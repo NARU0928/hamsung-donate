@@ -70,7 +70,7 @@
       <div class="cut">은행 앱에서 받는 분이 <b>‘사회적협동조합 함께’</b>까지만 보여도 맞는 계좌예요.</div>
       <button class="copy" id="copy" type="button">계좌번호 복사하기</button>
       <div class="hint">복사한 뒤 은행 앱에서 <b>신한은행</b>을 고르고 붙여 넣으세요.</div>
-      <div class="receipt">기부금 영수증 발급과 연말정산 세액공제가 돼요</div>
+      <div class="receipt">기부금 영수증 발급과 연말정산 세액공제가 돼요.</div>
     </section>
 
     <h2>받는 분에게 표시되는 이름</h2>
@@ -93,7 +93,7 @@
       <p>사회적협동조합 함께성장교육 · 02-6264-0532</p>
     </footer>
   </div></main>
-  <div class="toast" id="toast">계좌번호를 복사했어요</div>
+  <div class="toast" id="toast">계좌번호를 복사했어요.</div>
 <script>
 (function(){
   var DIGITS='140015146499', btn=document.getElementById('copy'), toast=document.getElementById('toast'), t;
@@ -104,8 +104,8 @@
     document.body.removeChild(ta);return ok;
   }
   function done(ok){
-    if(ok){btn.textContent='복사했어요 ✓';btn.classList.add('done');show('계좌번호를 복사했어요');setTimeout(function(){btn.textContent='계좌번호 복사하기';btn.classList.remove('done')},2500)}
-    else{show('번호를 길게 눌러 복사해 주세요')}
+    if(ok){btn.textContent='복사했어요 ✓';btn.classList.add('done');show('계좌번호를 복사했어요.');setTimeout(function(){btn.textContent='계좌번호 복사하기';btn.classList.remove('done')},2500)}
+    else{show('번호를 길게 눌러 복사해 주세요.')}
   }
   btn.addEventListener('click',function(){
     if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(DIGITS).then(function(){done(true)},function(){done(fallback())})}
