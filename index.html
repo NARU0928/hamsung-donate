@@ -28,6 +28,10 @@
   .num{font-weight:800;font-size:min(34px,8.4vw);white-space:nowrap;color:var(--teal);letter-spacing:.01em;margin:8px 0 2px;font-variant-numeric:tabular-nums;user-select:all;-webkit-user-select:all}
   .holder{font-size:14px;color:var(--gray)}
   .holder b{color:var(--navy);font-weight:700}
+  .bk{display:inline-flex;align-items:center;gap:6px}
+  .bk img{display:block;width:24px;height:24px}
+  .cut{margin-top:10px;font-size:13px;color:var(--navy);background:var(--mint);border-radius:10px;padding:8px 10px}
+  .cut b{font-weight:700}
   .copy{display:block;width:100%;margin-top:14px;border:0;border-radius:14px;background:var(--org);color:#fff;font:inherit;font-size:18px;font-weight:700;padding:15px 10px;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .08s}
   .copy:active{transform:scale(.98)}
   .copy.done{background:var(--teal)}
@@ -60,9 +64,10 @@
   </header>
   <main class="sheet"><div class="wrap">
     <section class="acct">
-      <div class="bank"><span class="tag">후원 계좌</span>신한은행</div>
+      <div class="bank"><span class="tag">후원 계좌</span><span class="bk"><img src="data:image/png;base64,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" alt="" width="24" height="24">신한은행</span></div>
       <div class="num" id="num">140-015-146499</div>
       <div class="holder">예금주 <b>사회적협동조합 함께성장교육</b></div>
+      <div class="cut">은행 앱에서 받는 분이 <b>‘사회적협동조합 함께’</b>까지만 보여도 맞는 계좌예요.</div>
       <button class="copy" id="copy" type="button">계좌번호 복사하기</button>
       <div class="hint">복사한 뒤 은행 앱에서 <b>신한은행</b>을 고르고 붙여 넣으세요.</div>
       <div class="receipt">기부금 영수증 발급과 연말정산 세액공제가 돼요</div>
