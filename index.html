@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>함께성장교육 후원 계좌</title>
+<meta name="description" content="사회적협동조합 함께성장교육 후원 계좌 안내">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#24304A">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@800&display=swap">
+<style>
+  :root{--navy:#24304A;--org:#EF8000;--teal:#127C6E;--mint:#DDF3EE;--cream:#FBF1E4;--bg:#FFFDF8;--line:#E7D9C6;--gray:#6B7385}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;background:var(--navy);color:var(--navy);min-height:100vh;word-break:keep-all;line-height:1.5}
+  .top{padding:22px 20px 18px;text-align:center;color:#fff}
+  .top .ev{display:inline-block;font-size:13px;font-weight:600;color:#FFD27A;letter-spacing:.02em}
+  .top h1{font-family:'Hahmlet ExtraBold','Hahmlet',serif;font-weight:800;font-size:27px;margin-top:4px;letter-spacing:-.01em}
+  .sheet{background:var(--bg);border-radius:22px 22px 0 0;padding:22px 18px 34px;min-height:calc(100vh - 110px)}
+  .wrap{max-width:440px;margin:0 auto}
+  .acct{background:#fff;border:2px solid var(--teal);border-radius:18px;padding:18px 16px 16px;text-align:center}
+  .bank{display:flex;align-items:center;justify-content:center;gap:8px;font-size:16px;font-weight:700}
+  .tag{background:var(--teal);color:#fff;font-size:12.5px;font-weight:600;border-radius:99px;padding:3px 10px}
+  .num{font-weight:800;font-size:34px;color:var(--teal);letter-spacing:.01em;margin:8px 0 2px;font-variant-numeric:tabular-nums;user-select:all;-webkit-user-select:all}
+  .holder{font-size:14px;color:var(--gray)}
+  .holder b{color:var(--navy);font-weight:700}
+  .copy{display:block;width:100%;margin-top:14px;border:0;border-radius:14px;background:var(--org);color:#fff;font:inherit;font-size:18px;font-weight:700;padding:15px 10px;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .08s}
+  .copy:active{transform:scale(.98)}
+  .copy.done{background:var(--teal)}
+  .hint{font-size:13px;color:var(--gray);margin-top:8px}
+  .receipt{margin-top:12px;background:#FFF4E5;border-radius:12px;padding:9px 12px;font-size:13.5px;font-weight:600;color:#B35F00;text-align:center}
+  h2{font-size:17px;font-weight:700;margin:26px 0 10px}
+  .name{background:var(--cream);border-radius:16px;padding:16px}
+  .name .rule{font-size:16px;font-weight:700}
+  .name .ex{display:flex;align-items:center;gap:10px;margin-top:10px;background:#fff;border:1.5px dashed var(--line);border-radius:12px;padding:10px 12px}
+  .name .ex span{font-size:12.5px;color:var(--gray);white-space:nowrap}
+  .name .ex strong{font-size:22px;font-weight:800;letter-spacing:.03em}
+  .name p{font-size:13.5px;color:var(--gray);margin-top:10px}
+  ol{list-style:none;counter-reset:s}
+  ol li{counter-increment:s;display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}
+  ol li:last-child{border-bottom:0}
+  ol li::before{content:counter(s);flex:none;width:28px;height:28px;border-radius:50%;background:var(--org);color:#fff;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+  ol li b{display:block;font-size:15.5px}
+  ol li small{display:block;font-size:13.5px;color:var(--gray);margin-top:1px}
+  .foot{margin-top:28px;text-align:center}
+  .foot .brand{font-family:'Hahmlet ExtraBold','Hahmlet',serif;font-weight:800;font-size:18px;color:var(--navy)}
+  .foot p{font-size:12px;color:var(--gray);margin-top:6px}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--navy);color:#fff;font-size:14.5px;font-weight:600;border-radius:99px;padding:11px 20px;opacity:0;transition:.25s;pointer-events:none;white-space:nowrap}
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+  <header class="top">
+    <span class="ev">2026 함성의 밤 · 후원존 납부 창구</span>
+    <h1>계좌이체로 후원하기</h1>
+  </header>
+  <main class="sheet"><div class="wrap">
+    <section class="acct">
+      <div class="bank"><span class="tag">후원 계좌</span>신한은행</div>
+      <div class="num" id="num">140-015-146499</div>
+      <div class="holder">예금주 <b>사회적협동조합 함께성장교육</b></div>
+      <button class="copy" id="copy" type="button">계좌번호 복사하기</button>
+      <div class="hint">복사한 뒤 은행 앱에서 <b>신한은행</b>을 고르고 붙여 넣으세요.</div>
+      <div class="receipt">기부금 영수증 발급과 연말정산 세액공제가 돼요</div>
+    </section>
+
+    <h2>받는 분에게 표시되는 이름</h2>
+    <div class="name">
+      <div class="rule">성함 + 휴대폰 끝 4자리</div>
+      <div class="ex"><span>예시</span><strong>김함성1234</strong></div>
+      <p>보내실 때 ‘받는 분 통장 표시’를 이렇게 바꿔 주세요. 누가 보내셨는지 알아야 기부금 영수증을 정확히 보내 드릴 수 있어요.</p>
+    </div>
+
+    <h2>이렇게 하면 끝나요</h2>
+    <ol>
+      <li><div><b>계좌번호 복사</b><small>위 주황 버튼을 눌러요.</small></div></li>
+      <li><div><b>은행 앱에서 이체</b><small>신한은행 선택, 붙여 넣기, 이름 표시를 바꿔 보내요.</small></div></li>
+      <li><div><b>이체 완료 화면 보여 주기</b><small>납부 창구에서 화면을 보여 주시면 구매표에 납부 확인 도장을 찍어 드려요.</small></div></li>
+      <li><div><b>후원 명단에 적기</b><small>기부금 영수증을 원하시면 창구의 후원 명단에 성함과 연락처를 남겨 주세요.</small></div></li>
+    </ol>
+
+    <footer class="foot">
+      <div class="brand">함께성장교육</div>
+      <p>사회적협동조합 함께성장교육 · 02-6264-0532</p>
+    </footer>
+  </div></main>
+  <div class="toast" id="toast">계좌번호를 복사했어요</div>
+<script>
+(function(){
+  var DIGITS='140015146499', btn=document.getElementById('copy'), toast=document.getElementById('toast'), t;
+  function show(msg){toast.textContent=msg;toast.classList.add('on');clearTimeout(t);t=setTimeout(function(){toast.classList.remove('on')},2200)}
+  function fallback(){
+    var ta=document.createElement('textarea');ta.value=DIGITS;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();ta.setSelectionRange(0,99);var ok=false;try{ok=document.execCommand('copy')}catch(e){}
+    document.body.removeChild(ta);return ok;
+  }
+  function done(ok){
+    if(ok){btn.textContent='복사했어요 ✓';btn.classList.add('done');show('계좌번호를 복사했어요');setTimeout(function(){btn.textContent='계좌번호 복사하기';btn.classList.remove('done')},2500)}
+    else{show('번호를 길게 눌러 복사해 주세요')}
+  }
+  btn.addEventListener('click',function(){
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(DIGITS).then(function(){done(true)},function(){done(fallback())})}
+    else done(fallback());
+  });
+})();
+</script>
+</body>
+</html>
